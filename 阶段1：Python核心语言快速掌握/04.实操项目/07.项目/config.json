@@ -1,0 +1,8 @@
+{
+  "app_name": "学习助手",
+  "extensions": [
+    ".py",
+    ".md"
+  ],
+  "enabled": true
+}
